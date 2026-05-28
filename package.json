@@ -1,0 +1,23 @@
+{
+  "name": "rambot",
+  "version": "1.0.0",
+  "description": "rambot is a learning bot",
+  "keywords": [
+    "bot",
+    "rambot",
+    "telegram",
+    "bot"
+  ],
+  "license": "ISC",
+  "author": "Affan Ramadhan",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "dev": "nodemon main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "node-telegram-bot-api": "^0.67.0"
+  }
+}
